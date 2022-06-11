@@ -5,7 +5,7 @@
 
 * Az oldalon találsz paramétereket: **temperature**, **Top-P**, **Top-K** és **Maxtoken** , mint beállítási lehetőségeket, valamint egy nagy szövegdobozt. A jobb felső sarokban pedig a Generálás gombot helyeztük el, ezzel indíthatod el a modellt.
 
-*A modellt a **_promptok_** segítségével lehet használatba venni. A prompt egy szöveges utasítás.  Ezután a promptokat mindig vastag, dőlt betűkkel 
+* A modellt a **_promptok_** segítségével lehet használatba venni. A prompt egy szöveges utasítás.  Ezután a promptokat mindig vastag, dőlt betűkkel 
  jelöljük: 
 
  _**Ki volt a McDonald's alapítója?**_ 
@@ -25,7 +25,7 @@ _**Stephen King horror író vagy, az új regényed egy kocsmáról szól, ahol 
   létre. Minden mást a modell intéz, ezért hívják ezt a technológiát Szoftver 3.0-nak.
 
 
-_**A Maya egy chatbot, amely ötödik osztályos diákokkal beszélget a csillagászatról. Úgy válaszol, hogy azt egy kisgyerek is megértse.**_
+_**Myra egy chatbot, amely ötödik osztályos diákokkal beszélget a csillagászatról. Úgy válaszol, hogy azt egy kisgyerek is megértse.**_
 
 
 _**Diák: Mi a különbség a meteor és a meteorit között?**_
