@@ -103,3 +103,19 @@ _**név: Tubi**_
 _**Kisállat: barátságos, de félénk kiskutya szürke, barna és barna foltokkal az arcon.**_
 _**név:**_
 
+
+## Társasjáték generálás:   temperature 0.5 felett 
+
+_**név: sakk**_
+
+_**játékmenet:  A játék nem tartalmaz rejtett információkat. Minden játékos 16 bábuval kezd: egy király, egy királynő, két bástya, két lovag, két püspök és nyolc gyalog. Mindegyik bábutípus másképp mozog, a legerősebb a királynő, a legkisebb pedig a gyalog. A cél az ellenfél királyának sakkmattozása. Ebből a célból a játékos bábuit arra használják, hogy megtámadják és elkapják az ellenfél bábuit, miközben egymást támogatják. A játék során a játék jellemzően abból áll, hogy az ellenfél hasonló figuráira cseréljük a figurákat, keressünk és tervezzünk lehetőségeket előnyös helyzetekre vagy jobb pozíció megszerzésére. A sakk-matt mellett egy játékos nyeri meg a játékot, ha az ellenfél lemond, vagy időzített játékban kifut az időből. Számos módja van annak, hogy egy meccs döntetlenre végződjön.**_
+
+_**név: monopólium**_
+
+_**játékmenet: A játékosok két hatoldalú kockával dobnak a játéktáblán mozogva, ingatlanokat vásárolnak és kereskednek, és házakat és szállodákat fejlesztenek. A játékosok bérleti díjat szednek be ellenfeleiktől, azzal a céllal, hogy csődbe vigyék őket. Pénzt is lehet szerezni vagy elveszíteni különböző kártyákkal, valamint adómezőkkel. A játékosok börtönbe kerülhetnek, ahonnan addig nem mozdulhatnak el, amíg nem teljesítik a több feltétel egyikét.**_
+
+_**név: Irány a Mars**_
+
+_**játékmenet: A játék célja, hogy egyik bolygóról a másikra utazzunk, és ne fogyjunk ki az üzemanyagból. A játék a Földön kezdődik, ahol a játékos űrszondája fel van töltve az utazáshoz. A játékosnak sorrendben fel kell látogatnia minden bolygóra, és végül a Marson kell végeznie. Amikor meglátogat egy bolygót, a játékosnak le kell szállnia arra, és a lehető legkevesebb üzemanyagot kell használnia ehhez, illetve az utazás következő szakaszához való tankoláshoz. Egyes bolygókon nehezebb leszállni, mint másokon. Az üstökösök veszélyes akadályok. A bolygók természetükkel kapcsolatos további információkért vizsgálhatók, és az üstökösre leszállt űrhajók ingyenesen tankolhatnak az üstökösnél.**_
+
+_**név: Kalózok**_
