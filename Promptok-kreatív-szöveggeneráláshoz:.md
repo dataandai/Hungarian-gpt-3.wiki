@@ -104,7 +104,7 @@ _**Kisállat: barátságos, de félénk kiskutya szürke, barna és barna foltok
 _**név:**_
 
 
-## Társasjáték generálás:   temperature 0.5 felett 
+## Társasjáték generálás:   temperature=0.5 felett 
 
 _**név: sakk**_
 
