@@ -148,3 +148,8 @@ _**Terméknevek:**_
 _**Kérem, adjon marketingstratégiát a következőhöz: Blogbejegyzésem megosztása a Médiumon az Ofal elektromos autók használatáról, marketingstratégiák, tweetek és Instagram létrehozására leírások.**_
 _**Célközönség: Az Ofal és a kreatív folyamat iránt érdeklődők. Marketingszakemberek akik eszközöket keresnek jobb kampányok készítéséhez.**_
 _**Stratégia:**_
+
+
+
+## Kérdezd angolul, de a válasz magyar nyelvű legyen:    temperature = 0.3
+_**Create a list of 8 questions in Hungarian for my interview with a science fiction author:**_
