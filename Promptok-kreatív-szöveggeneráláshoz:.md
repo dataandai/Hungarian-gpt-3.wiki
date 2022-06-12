@@ -174,3 +174,118 @@ _**kép: Apple számítógép**_
 _**szöveg: Egy kis lépés az embernek, hatalmas ugrás az emberiségnek.**_
 
 _**kép:**_
+
+
+## Folytasd a sort:     temperature = 0.8 körül  
+
+_**I AM light**_
+_**I AM Infinite**_
+_**I AM the channel**_
+_**I AM expanding**_
+_**I AM psychedelic**_
+_**I AM vibration**_
+_**I AM timeless**_
+_**I AM unity**_
+_**I AM activating**_
+_**I AM resonance**_
+_**I AM galactic**_
+_**I AM radiant**_
+_**I AM defined**_
+_**I AM electric**_
+_**I AM lunar**_
+_**I AM magnetic**_
+_**I AM planetary**_
+_**I AM balanced**_
+_**I AM organized**_
+_**I AM connected**_
+_**I AM inspired**_
+_**I AM in harmony**_
+_**I AM integrity**_
+_**I AM perfect**_
+_**I AM manifestation**_
+_**I AM dissolving**_
+_**I AM releasing**_
+_**I AM liberated**_
+_**I AM dedicated**_
+_**I AM universalized enduring & transcending mantra**_
+_**I AM earth-ing**_
+_**I AM being**_
+_**I AM communicating**_
+_**I AM spirit**_
+_**I AM breathing**_
+_**I AM cosmic**_
+_**I AM essence**_
+_**I AM power**_
+_**I AM action**_
+_**I AM dreaming**_
+_**I AM abundance**_
+_**I AM intuition**_
+_**I AM god**_
+_**I AM extreme**_
+_**I AM internal**_
+_**I AM external**_
+_**I AM flowering**_
+_**I AM clocking**_
+_**I AM aware**_
+_**I AM life-force**_
+_**I AM surviving**_
+_**I AM d.m.t**_
+_**I AM spiraling**_
+_**I AM art**_
+_**I AM accomplishing**_
+_**I AM healing**_
+_**I AM beauty**_
+_**I AM elegance**_
+_**I AM pure**_
+_**I AM flowing**_
+_**I AM love**_
+_**I AM chakras**_
+_**I AM coinciding**_
+_**I AM playing**_
+_**I AM magic**_
+_**I AM illusive**_
+_**I AM free will**_
+_**I AM wise**_
+_**I AM exploring**_
+_**I AM space & time**_
+_**I AM waking life**_
+_**I AM vivid**_
+_**I AM enchanting**_
+_**I AM timelessness in complete infinite design**_
+_**I AM alien**_
+_**I AM human**_
+_**I AM receptive**_
+_**I AM vision**_
+_**I AM energy**_
+_**I AM mindful & questioning**_
+_**I AM answering**_
+_**I AM intelligent**_
+_**I AM fearless**_
+_**I AM evolving**_
+_**I AM opening my third eye to the unseen vision**_
+_**I AM translating**_
+_**I AM synchronicity**_
+_**I AM reflecting**_
+_**I AM endlessness**_
+_**I AM order & chaos**_
+_**I AM the tao**_
+_**I AM crystalized**_
+_**I AM self generation**_
+_**I AM affirming**_
+_**I AM enlightened**_
+_**I AM life**_
+_**I AM a tone**_
+_**I AM a color**_
+_**I AM electronic**_
+_**I AM the lunar & solar opposite & polar language**_
+_**I AM radial**_
+_**I AM particles of plasma**_
+_**I AM endurance**_
+_**I Am cosmic**_
+_**I AM releasing**_
+_**I AM perfect**_
+_**I AM liberated**_
+_**I AM pulsing**_
+_**I AM realizing**_
+
+* A fenti lista hossza tetszőlegesen rövidíthető. Érdemes megnézni, hogy milyen mennyiségeknél változik a generált tartalom minősége. Forrás (Liquid Soul, Galactic mantra)
