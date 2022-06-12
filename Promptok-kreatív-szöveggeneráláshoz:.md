@@ -119,3 +119,25 @@ _**név: Irány a Mars**_
 _**játékmenet: A játék célja, hogy egyik bolygóról a másikra utazzunk, és ne fogyjunk ki az üzemanyagból. A játék a Földön kezdődik, ahol a játékos űrszondája fel van töltve az utazáshoz. A játékosnak sorrendben fel kell látogatnia minden bolygóra, és végül a Marson kell végeznie. Amikor meglátogat egy bolygót, a játékosnak le kell szállnia arra, és a lehető legkevesebb üzemanyagot kell használnia ehhez, illetve az utazás következő szakaszához való tankoláshoz. Egyes bolygókon nehezebb leszállni, mint másokon. Az üstökösök veszélyes akadályok. A bolygók természetükkel kapcsolatos további információkért vizsgálhatók, és az üstökösre leszállt űrhajók ingyenesen tankolhatnak az üstökösnél.**_
 
 _**név: Kalózok**_
+
+
+
+## Terméknév generátor:
+
+_**Termékleírás: Komplett otthoni edzőterem, amely minden lakásban elfér.**_
+
+_**Magszavak: intelligens, törekvő, luxus, futurisztikus**_
+
+_**Terméknevek: InfinityHome, Quantum, FlexFit, Flight, FutureFit.**_
+
+_**Termékleírás: Megfizethető elektromos kerékpár.**_
+
+_**Magszavak: Könnyű, környezetbarát, praktikus, megbízható.**_
+
+_**Terméknevek: Pegasus, Swifty, SunRunner, Wave, Amp.**_
+
+_**Termékleírás: Nulla szénhidráttartalmú gabonapehely, amely remek ízű.**_
+
+_**Magszavak: fitness, egészséges, keto, tiszta, ízletes.**_
+
+_**Terméknevek:**_
