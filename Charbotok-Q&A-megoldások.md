@@ -26,6 +26,10 @@ _**K: Hol tartották az 1992-es olimpiát?**_
 
 _**V: Az 1992-es olimpiai játékokat a spanyolországi Barcelonában rendezték.**_
 
+_**K: Mi a skvikek  párhuzamossága?**_
+
+_**V: Ismeretlen**_
+
 _**K: Hol laknak a mókusok?**_
 
 _**V:**_
