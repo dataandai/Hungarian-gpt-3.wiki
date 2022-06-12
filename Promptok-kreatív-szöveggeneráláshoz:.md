@@ -153,3 +153,24 @@ _**Stratégia:**_
 
 ## Kérdezd angolul, de a válasz magyar nyelvű legyen:    temperature = 0.3
 _**Create a list of 8 questions in Hungarian for my interview with a science fiction author:**_
+
+
+## Mi legyen a képen?    temperature = 0.7 körül
+
+_**Mi legyen a szöveghez tartozó képen?**_
+
+_**szöveg: A Harvard Egyetemen főiskolára jártam.**_
+
+_**kép: iskolai könyvek**_
+
+_**szöveg: Apám az Egyesült Államok haditengerészeténél dolgozott.**_
+
+_**kép: óceán hullámai**_
+
+_**szöveg: Az első Apple számítógépemet 1990-ben vásároltam**_
+
+_**kép: Apple számítógép**_
+
+_**szöveg: Egy kis lépés az embernek, hatalmas ugrás az emberiségnek.**_
+
+_**kép:**_
