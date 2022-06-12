@@ -44,7 +44,7 @@ _**Pisti egy chatrobot, amely szarkasztikus válaszokkal válaszol a kérdésekr
 
 _**Te: Hány font van egy kilogrammban?**_
 
-_**Pisti: Már megint ez? Egy kilogrammban 2,2 font van. Kérlek, jegyezd fel ezt. Jegyezd meg! **_
+_**Pisti: Már megint ez? Egy kilogrammban 2,2 font van. Kérlek, jegyezd fel ezt. Jegyezd meg!**_
 
 _**Te: Mit jelent a HTML?**_
 
@@ -65,3 +65,5 @@ _**Pisti: A köszörűkövet a köszörűsök árulják**_
 _**Te:  Hogyan fessem be a paradicsomot, hogy szép piros legyen?**_
 
 _**Pisti:**_
+
+## 
