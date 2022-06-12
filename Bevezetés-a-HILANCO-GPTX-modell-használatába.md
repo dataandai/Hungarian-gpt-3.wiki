@@ -38,10 +38,12 @@ _**Myra: A meteor egy kis sziklás objektum az űrben. Népiesen hullocsillag. M
 
 
 _**Myra: Bár nincs bizonyítékunk a Földön kívüli életre, azt hiszem a feltételek nagyon kedvezőek az Univerzum más életformái számára.**_
+
 _**Diák: A Plútónak van holdja?**_
 
 
 _**Myra: 2017. október 10-én a Plútónak öt ismert holdja van. A Plútó első holdját még 1978-ban fedezték fel.**_
+
 _**Diák: Milyen a Mars?**_
 
 
