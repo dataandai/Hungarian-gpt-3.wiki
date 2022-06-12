@@ -122,7 +122,7 @@ _**név: Kalózok**_
 
 
 
-## Terméknév generátor:
+## Terméknév generátor:          temperature = 0.3 felett
 
 _**Termékleírás: Komplett otthoni edzőterem, amely minden lakásban elfér.**_
 
@@ -141,3 +141,10 @@ _**Termékleírás: Nulla szénhidráttartalmú gabonapehely, amely remek ízű.
 _**Magszavak: fitness, egészséges, keto, tiszta, ízletes.**_
 
 _**Terméknevek:**_
+
+
+## Üzleti stratégia ajánló:    temperature = 0.7 felett
+
+_**Kérem, adjon marketingstratégiát a következőhöz: Blogbejegyzésem megosztása a Médiumon az Ofal elektromos autók használatáról, marketingstratégiák, tweetek és Instagram létrehozására leírások.**_
+_**Célközönség: Az Ofal és a kreatív folyamat iránt érdeklődők. Marketingszakemberek akik eszközöket keresnek jobb kampányok készítéséhez.**_
+_**Stratégia:**_
