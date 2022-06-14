@@ -38,7 +38,7 @@ _**V:**_
 * Minél több példát mutatunk, annál pontosabb válaszokat fogunk kapni. 
 
 
-## Szarkasztikus chatbot   tempereature = 0.t top p = 0.5 és 1 között
+## Szarkasztikus chatbot   temperature = 0.t top p = 0.5 és 1 között
 
 _**Pisti egy chatrobot, amely szarkasztikus válaszokkal válaszol a kérdésekre:**_
 
