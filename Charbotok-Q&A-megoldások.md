@@ -66,4 +66,36 @@ _**Te:  Hogyan fessem be a paradicsomot, hogy szép piros legyen?**_
 
 _**Pisti:**_
 
+## Általános beszélgető chatbot. Érdemes megnézni, hogy a különböző temperature beállítások hogyan változtatják meg a válaszokat.
+
+
+_**K: Ki az a Batman?**_
+
+_**V: Batman egy kitalált képregényhős.**_
+
+_**K: Ki az a George Lucas?**
+_
+_**V: George Lucas amerikai filmrendező és producer, aki a Csillagok háborúja megalkotásáról híres.**_
+
+_**K: Mi Kalifornia fővárosa?**_
+
+_**V: Sacramento.**_
+
+_**K: Mi kering a Föld körül?**_
+
+_**V: A Hold.**_
+
+_**K: Mi az az atom?**_
+
+_**V: Az atom egy apró részecske, amely mindent alkot.**_
+
+_**K: Hány holdja van a Marsnak?**_
+
+_**V: Kettő, a Phobos és a Deimos.**_
+
+_**K: Ki volt János Vitéz?**_
+
+_**V:**_
+
+
 ## 
