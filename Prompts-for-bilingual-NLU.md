@@ -1,4 +1,5 @@
-## Kétnyelvű, sok példát tartalmazó NLU 
+## Kétnyelvű, sok példát tartalmazó NLU élelmiszer kereskedelmi szöveges adatok struktúrálásához  
+## English version   with 0.05 temperature value
 
 _**A thousand kilograms of Evian water.**_
 
@@ -111,3 +112,59 @@ _**Product: ABC feta cheese Quantity:75kg**_
 _**Order seventeen hundred pieces of Mester strawberry cake. Product:Mester strawberry cake Quantity:700 pieces**_
 
 _**Two million cans of Bamboo tofu with two hundred grams**_
+
+
+
+## Magyar verzió /kicsit rövidebb/
+
+_**Ezer kilogramm Evian víz.**_
+
+_**Termék:Evian víz Mennyiség:ezer kilogramm**_
+
+_**Tizenhat doboz csengőpapír.**_
+
+_**Termék:paprika Mennyiség:16 doboz**_
+
+_**Húsz kilogramm és 50 dekagramm edami sajt.**_
+
+_**Termék:edami sajt Mennyiség:20kg 50dkg**_
+
+_**Négy raklap gluténmentes virágot kérünk Mester Családtól. Termék:Mester Család gluténmentes virág Mennyiség:4 raklap**_
+
+_**Harminckétmillió Orbit áfonya ízű rágógumit kell rendelnem. Termék:Orbit áfonya ízű rágógumi Mennyiség:32000000**_
+
+_**Száz csomag Fusilli Barilla tészta.**_
+
+_**Termék:Fusilli Barilla tészta Mennyiség: 100 csomag**_
+
+_**Ötvenhat csomag Erdbeeren-Berry Sol.**_
+
+_**Termék:Erdbeeren-Berry Sol Mennyiség: 56 csomag**_
+
+_**Hatvankilenc raklap 1 literes Soja ital.**_
+
+_**Termék: Soja 1 literes kiszerelésben: Termék: 1 liter Soja Drink Mennyiség: 1 liter Soja Drink: Soja Soja termék mennyisége: 69 raklap.**_
+
+_**Száznégy doboz 400 ml-es kókusztej.**_
+
+_**Termék: Kókusztej 400 ml Mennyiség: 104 doboz**_
+
+_**2 tonna Szentkirályi szikvíz, ami 2 literes.**_
+
+_**Termék: Szikrázó Szentkirályi víz 2 liter Mennyiség: 2 tonna**_
+
+_**Háromszázhuszonhét üveg krémes mogyoróvaj.**_
+
+_**Termék:Krémes mogyoróvaj Mennyiség:327 üveg**_
+
+_**Szükségünk van hetvenegy csomag Alesto vegyes mogyoróra, ami 200g**_
+
+_**termék: Alesto vegyes mogyoró 200g Mennyiség: 71 csomag**_
+
+_**Rendeljünk Baguette Tastino 250g-tól nyolc raklapot.**_
+
+_**Termék: Baguette Tastino 250g Mennyiség: 8 raklap**_
+
+_**800 raklap zéró kóla, ami 1.75 literes.**_
+
+
