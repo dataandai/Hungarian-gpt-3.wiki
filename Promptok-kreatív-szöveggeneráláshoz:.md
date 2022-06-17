@@ -289,3 +289,9 @@ _**I AM pulsing**_
 _**I AM realizing**_
 
 * A fenti lista hossza tetszőlegesen rövidíthető. Érdemes megnézni, hogy milyen mennyiségeknél változik a generált tartalom minősége. Forrás (Liquid Soul, Galactic mantra)
+
+
+## Esküvői jókívánságok!   temperature = 0.66 
+**_Mit tanácsolnál egy fiatal párnak házasságkötésük alkalmából?_**
+
+Elmondom nekik, hogy véleményem szerint a házasság egy közös döntés, és a kapcsolatotok milyen szoros és kölcsönös. Azt is elmondhatom, hogy a házasság a kapcsolatotok új szakasza, és ez idő alatt sok mindenen keresztülmentetek. Amikor kimondjátok a boldogító igent, akkor egy olyan kölcsönös szövetséget köttök, amelyben egymásra bízzátok a gondjaitokat, a problémáitokat, a terveiteket, a céljaitokat. Azt is elmondhatom, hogy az, hogy együtt vagytok, a kapcsolatotok számtalan örömteli pillanatának egyike. Mindketten egymásra támaszkodtok, és egymásra számíthattok. A házasság tökéletesen megfelelő arra, hogy segítsenek egymásnak a feladatok megoldásában. A házasság egy közös döntés A házasság egy közös döntés. A házassági szerződésben minden tagnak kötelezettségei vannak, és közös jogai. A házassági szerződésben minden tagnak egyenlő joga van ahhoz, hogy kapcsolatukat a kölcsönösség és a kölcsönös bizalom jellemezze. Mindketten egyenlő mért
