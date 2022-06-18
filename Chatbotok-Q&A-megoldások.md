@@ -22,6 +22,10 @@ _**K: Hogyan működik egy távcső?**_
 
 _**V: A távcsövek lencséket vagy tükröket használnak a fény fókuszálására és a tárgyak közelebbi megjelenítésére.**_
 
+_**K: Hol vetted?**_
+
+_**V: A Nagypatikába.**_
+
 _**K: Hol tartották az 1992-es olimpiát?**_
 
 _**V: Az 1992-es olimpiai játékokat a spanyolországi Barcelonában rendezték.**_
