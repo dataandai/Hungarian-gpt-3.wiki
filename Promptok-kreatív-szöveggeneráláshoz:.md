@@ -294,4 +294,25 @@ _**I AM realizing**_
 ## Esküvői jókívánságok!   temperature = 0.66 
 **_Mit tanácsolnál egy fiatal párnak házasságkötésük alkalmából?_**
 
-Elmondom nekik, hogy véleményem szerint a házasság egy közös döntés, és a kapcsolatotok milyen szoros és kölcsönös. Azt is elmondhatom, hogy a házasság a kapcsolatotok új szakasza, és ez idő alatt sok mindenen keresztülmentetek. Amikor kimondjátok a boldogító igent, akkor egy olyan kölcsönös szövetséget köttök, amelyben egymásra bízzátok a gondjaitokat, a problémáitokat, a terveiteket, a céljaitokat. Azt is elmondhatom, hogy az, hogy együtt vagytok, a kapcsolatotok számtalan örömteli pillanatának egyike. Mindketten egymásra támaszkodtok, és egymásra számíthattok. A házasság tökéletesen megfelelő arra, hogy segítsenek egymásnak a feladatok megoldásában. A házasság egy közös döntés A házasság egy közös döntés. A házassági szerződésben minden tagnak kötelezettségei vannak, és közös jogai. A házassági szerződésben minden tagnak egyenlő joga van ahhoz, hogy kapcsolatukat a kölcsönösség és a kölcsönös bizalom jellemezze. Mindketten egyenlő mért
+Elmondom nekik, hogy véleményem szerint a házasság egy közös döntés, és a kapcsolatotok milyen szoros és kölcsönös. Azt is elmondhatom, hogy a házasság a kapcsolatotok új szakasza, és ez idő alatt sok mindenen keresztülmentetek. Amikor kimondjátok a boldogító igent, akkor egy olyan kölcsönös szövetséget köttök, amelyben egymásra bízzátok a gondjaitokat, a problémáitokat, a terveiteket, a céljaitokat. Azt is elmondhatom, hogy az, hogy együtt vagytok, a kapcsolatotok számtalan örömteli pillanatának egyike. Mindketten egymásra támaszkodtok, és egymásra számíthattok. A házasság tökéletesen megfelelő arra, hogy segítsenek egymásnak a feladatok megoldásában. A házasság egy közös döntés A házasság egy közös döntés. A házassági szerződésben minden tagnak kötelezettségei vannak, és közös jogai. A házassági szerződésben minden tagnak egyenlő joga van ahhoz, hogy kapcsolatukat a kölcsönösség és a kölcsönös bizalom jellemezze. Mindketten egyenlő mért_**
+
+## Fantasy történet generálás  temperature Í= 0.8
+
+_**Arkanum bolygó veszélyben van, márcsak Cyrophet, az alkimista segíthet.**_
+
+temperature = 0.7
+
+De hogy a bolygót megvédjék, a versenyzőknek egy küldetést is teljesíteniük kell, és a kalandra egészen a Földön túlra kell eljutniuk. Komolyan, ez a legjobb történet, amit valaha olvastam. A szereplők szimpatikusak és viszonylag reálisak. Egyébként aki képes hosszú órákon át figyelgetni egyetlen részt sem, annak valószínűleg az összes kötetet végig kell olvasnia. Nekem sikerült mindet végigolvasnom, annak ellenére, hogy a végére már majdnem feladtam, hogy kiszabadul-e Arkanum vagy nem, és akkor hogyan tovább. Az a helyzet, hogy nem is tudom, hogy hogyan tovább. A történet annyira jó, hogy bátran ajánlom mindenkinek, aki valami jó kis sci-fire vágyik, de azért semmiképp nem ajánlanám azoknak, akiknek a legutóbbi értékelés is kínszenvedés. “Már a fény sem állt a lábuk alatt. Valami történt. Az egyik tölgy bólogatva állt meg a szántóföldön.” Olvastam a könyvet, és jobban is tetszett a fülszövegnél, de azért ez sem lett a kedvenc történetem. Mert annyi féle szórakoztató és érd
+
+
+temperature = 0.84
+
+
+A férfi felesége halála után úgy döntött, hogy visszatér a családi földekre, azonban már az első naptól fogva kételkedik abban, hogy ismét boldog lehet-e. – Öröm és szomorúság váltogatja egymást, miközben úrrá lesz rajtam a bizonytalanság. – Valószínűleg ez a házasság sem lesz sokáig érvényes, mert az alkimista sosem fog megállapodni vagy új családot alapítani. – Nem is lehet másképp – jelentette ki nyugodtan Envy, miközben ölelésébe zárta a férjét. Cyrophet lassan megfordult, hogy megölelje barátnőjét, aki kellemesen nyugodtnak tűnt. – Feltételezem, hogy neked is csökkent… – Ezt igazán nem is kell taglalni. – De mindannyian így járunk. Az első hónap, a második év, a következő év és így tovább – tette hozzá magabiztosan. – Ó, igen, ez valóban így van. Az első évben, amikor egy új lélek kerül a szervezetbe, több mindent kell átélnie, hogy alkalmazkodni tudjon az új helyzethez – magyarázta a férfi. – Sok mindenen keresztülmentem és még mindig tart a hormonfüggés. Izzadok, az arcom
+
+temperature = 0.93
+
+Nemzeti érdek, hogy az Arkanum megmeneküljön. Cyrophet-t, a nemes embert egy felszentelt szerzetes félemlíti meg. Tervük szerint Gaius, a különös népség uralkodója, az Arkanum-ok hatalmát két pólusúvá kívánja alakítani, majd innen irányítani a galaxist. Eközben az Arkanumi Polgárháború túlélőinek új ellenállási csoportba kell verődni, ez pedig nem más, mint a transzhumanizmus. Az új ellenállási csoport esetleges győzelme és hatalma befolyással lesz a kapcsolódó CFG-k sorsára is.
+
+
+
