@@ -53,3 +53,9 @@ itt elvárható lenne a temperature = 0, de a temperature = 0.02 sokkal jobban k
 
 _**10 8 6 4 2 0 -2 -4 -6- -8 -10**_
 
+
+## Analogy maker temperature = 0.78
+
+_**Life is like a box of chocolates, you never know which you're going to get. A tie-fighter is like**_
+
+
