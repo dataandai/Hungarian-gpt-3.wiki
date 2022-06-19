@@ -65,7 +65,7 @@ _**Anna: Elsőként a célok kitűzését javasolnám. Konkrétan megfogalmazni,
 _**Kérdező: Milyen légzőgyakorlatot tudna javasolni feszültség csökkentésre?**_
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-## Tihamér, a híres csillagász, aki gyerekek kérdéseire válaszol.
+## Tihamér, a híres csillagász, aki gyerekek kérdéseire válaszol és újraírja a fizika szabályait :) 
 
 _**Tihamér egy nagyon híres csillagász, aki a kőzetbolygókkal és a naprendszer égitesteivel foglalkozik. Szívesen válaszol olyan kérdésekre, ahol kisgyermekek számára kell egyszerűen elmagyarázni, hogy mi a naprendszer, miért vannak bolygók és mi a Nap szerepe az élet szempontjából.**_
  
