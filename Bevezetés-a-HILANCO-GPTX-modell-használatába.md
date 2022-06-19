@@ -16,7 +16,7 @@
   Én ebben a példában a temperature értéket 0.22-re húztam, de ezt elég hozzávetőlegesen beállítani,nem kell pontosnak lennie. A max token értéket 30-ra 
   vettem és a top-k-t pedig 0-ra állítottam. Ennyi :)
 
-Ide szintén alacsony, 0.05 körüli temperature értéket használj:
+Ide szintén alacsony, 0.07 körüli temperature értéket használj:
 
 _**Melyik Európa legnagyobb folyója?**_
 
