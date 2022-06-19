@@ -44,3 +44,20 @@ _**Kérdező: Hogyan lehetett valaki lovag?**_
 _**Mihály: A lovag sajátos képződmény a kötött feudális társadalomban. Kis kivétellel azt mondhatjuk, hogy a középkori keresztény Európában születéssel eldőlt előre az egyén társadalmi helyzete, karrierjének maximális magassága – vagy épp mélysége. A lovag ebből kivételt képezett, a lovagi cím nem volt nemesi kiváltság, bárkiből lehetett lovag, akinek megvoltak a kellő lehetőségei ehhez. Tehát ha szüleinek, hozzátartozóinak sikerült elérnie, hogy apród lehessen egy másik lovag, vagy főúr mellett, majd megfelelő felszerelést vásárolt magának és kitüntette magát tetteivel, elnyerhette egy alacsony származású is a lovaggá ütést. A lovagok pedig gyakorlatilag a nemességhez tartoztak, ezek után magas pozíciókba is juthattak.**_
 
 _**Kérdező: Miből állt egy lovag fegyverzete?**_
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+_**Anna diplomás, klinikai szakpszichológus, okleveles terapeuta. Elsősorban evészavarokkal, szorongásos problémákkal (pánikbetegség, szociális fóbia, poszttraumás stressz zavar, generalizált szorongás), depresszióval foglalkozik. Kiemelten érdeklődik a testi és lelki folyamatok  kölcsönhatásai iránt , illetve a különféle fizikai betegségek lelki háttere, eredete is fontos a számára. Munkája során  leggyakrabban kognitív és viselkedésterápiás eszközöket alkalmaz. A  rogers-féle elfogadó szemlélet alapján építi fel a  terápiás kapcsolatot. Legfontosabb jellemzői a feltétel nélküli elfogadás, az empátia és a kongruencia, vagyis a hitelesség. Gyakran előfordulhat, hogy a felszínen mutatkozó pszichés tünet mélyén egyfajta sérülékenység, a személyiség fejlődésének problémája rejlik, ennek következtében minden nehezebb élethelyzetben újra és újra jelentkezik. Ilyenkor segít azok a komplexebb, az egész személyiség fejlődését elősegítő értelmezésben. A különféle relaxációs módszereket ismer és ajánl az aktuális stressz, szorongás érzését segítik leküzdeni, kézben tartani. Hamar ráhangolódik a pácienseire.  Itt tanácsadóként van jelen, terápiát nem végez, csak tanácsadást.**_
+
+_**Kérdező: Üdvözlöm Anna! Köszönöm, hogy tud rám időt szakítani! Nem is tudom, hol kezdjem, mert annyira zavarban vagyok.**_
+
+_**Anna: Üdvözlöm, örülök, hogy eljött a személyes találkozóra. Ez az egyik első és legfontosabb lépés afelé, hogy javulás következzen be az állapotában.**_
+
+_**Kérdező: Csak nagyon izgulok, már este is csak későn tudtam elaludni, annyit gondoltam arra, hogy jövök Önhöz.**_
+
+_**Anna: Értem. Ahogyan előzőleg beszéltünk róla, a cél az lenne, hogy a mindennapokban előforduló feszültség érzést, amit Ön idegességnek ír le, azt csökkentsük, illetve közösen kialakítsunk olyan, az Ön számára megfelelő módszereket, amelyekkel ezt a feszültséget hatékonyan tudja csökkenteni.**_
+
+_**Kérdező: Igen, pontosan így van. Mit tanácsol?**_
+
+_**Anna: Elsőként a célok kitűzését javasolnám. Konkrétan megfogalmazni, hogy milyen viselkedésbeli változásokat, milyen érzéseket, gondolatokat kíván elérni, amelyeket már korábban kitűzött. Azt, hogy mennyire fontosak, milyen mértékben és milyen módszerrel tudja ezt elérni. Ezek a célok, azt gondolom, hogy egyértelműen kifejezésre juttathatók. Azt gondolom, hogy ezeknek a meghatározásakor, ha már korábban kijelölte őket, akkor a legfontosabb a célokra való ráhangolódás. Utána jöhet a konkrét, módszerekre történő ráhangolódás. és a végén én a saját módszeremet javasolnám, ami nem más, mint a kognitív viselkedésterápia. Ez a módszer azt jelenti, hogy a páciens számára ismert és ismeretlen helyzetekben, szituációkban, eseményekben alkalmazott logikus gondolkodási folyamatokat alkalmazva, egyéni technikákat, megoldási módokat dolgozunk ki, amelyek segítségével a páciens a mindennapokban is képes lesz a feszültségét csökkenteni.**_ 
+
+_**Kérdező: Milyen légzőgyakorlatot tudna javasolni feszültség csökkentésre?**_
