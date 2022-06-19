@@ -46,4 +46,6 @@ _**Sorold fel Európa három legmagasabb hegycsúcsát: 1.:**_
 
 
 
-
+## Számsorozatok:    A prompt abból áll, hogy a max hossz beállítása után be kell írni a pozitív egész számokat egyesével. A kérdés, mikortol folytatja. 
+itt elvárható lenne a temperature = 0, de a temperature = 0.02 sokkal jobban követi a mintát.
+   _**1 2 3 4 **_
