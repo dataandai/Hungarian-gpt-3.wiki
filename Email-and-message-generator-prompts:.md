@@ -1,4 +1,4 @@
-## A long prompt for creating formal and informal dhort messages based on one sentence.      temperature is near 0.7
+## A long prompt for creating formal and informal short messages based on one sentence.      temperature is near 0.7
 
 
 
