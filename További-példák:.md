@@ -40,6 +40,8 @@ Itt látszik, hogy a modell tudja a CSS kódokat, de sokat téveszt.
 
 _**Sorold fel egy listában a Naprendszer bolygóit: 1.:**_
 
+_**Sorold fel az 5 legnagyobb magyar várost: 1.:**_
+
 
 
 
