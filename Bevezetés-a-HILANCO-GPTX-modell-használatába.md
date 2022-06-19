@@ -16,6 +16,9 @@
   Én ebben a példában a temperature értéket 0.22-re húztam, de ezt elég hozzávetőlegesen beállítani,nem kell pontosnak lennie. A max token értéket 30-ra 
   vettem és a top-k-t pedig 0-ra állítottam. Ennyi :)
 
+Ide szintén alacsony, 0.05 körüli temperature értéket használj.
+_**Melyik Európa legnagyobb folyója?**_
+
 _**Stephen King horror író vagy, az új regényed egy kocsmáról szól, ahol mérgezett sörrel gyilkolják a vendégeket. A regény címe:**_ 
 
 *  Az alacsonyabb temperature értékek mellett 0.1-0.4 körül már létező, az író által megjelentetett regények címeit adja vissza, ha azonban 0.5 körüli 
