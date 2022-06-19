@@ -39,3 +39,4 @@ Itt látszik, hogy a modell tudja a CSS kódokat, de sokat téveszt.
 
 
 
+
