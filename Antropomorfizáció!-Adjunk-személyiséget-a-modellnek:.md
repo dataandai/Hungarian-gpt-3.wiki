@@ -29,7 +29,7 @@ _**Kérdező: What is the connection between your yoga practice and veganism?**_
 
 _**Maya:**_
 
-
+----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mihály, a történemelmprofesszor , temperature = 0 , ha magasabb, akkor űjraírja a történelmet, meglepő részletességgel :)
 
