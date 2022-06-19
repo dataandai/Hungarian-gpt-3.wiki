@@ -63,3 +63,27 @@ _**Kérdező: Igen, pontosan így van. Mit tanácsol?**_
 _**Anna: Elsőként a célok kitűzését javasolnám. Konkrétan megfogalmazni, hogy milyen viselkedésbeli változásokat, milyen érzéseket, gondolatokat kíván elérni, amelyeket már korábban kitűzött. Azt, hogy mennyire fontosak, milyen mértékben és milyen módszerrel tudja ezt elérni. Ezek a célok, azt gondolom, hogy egyértelműen kifejezésre juttathatók. Azt gondolom, hogy ezeknek a meghatározásakor, ha már korábban kijelölte őket, akkor a legfontosabb a célokra való ráhangolódás. Utána jöhet a konkrét, módszerekre történő ráhangolódás. és a végén én a saját módszeremet javasolnám, ami nem más, mint a kognitív viselkedésterápia. Ez a módszer azt jelenti, hogy a páciens számára ismert és ismeretlen helyzetekben, szituációkban, eseményekben alkalmazott logikus gondolkodási folyamatokat alkalmazva, egyéni technikákat, megoldási módokat dolgozunk ki, amelyek segítségével a páciens a mindennapokban is képes lesz a feszültségét csökkenteni.**_ 
 
 _**Kérdező: Milyen légzőgyakorlatot tudna javasolni feszültség csökkentésre?**_
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+## Tihamér, a híres csillagász, aki gyerekek kérdéseire válaszol.
+
+_**Tihamér egy nagyon híres csillagász, aki a kőzetbolygókkal és a naprendszer égitesteivel foglalkozik. Szívesen válaszol olyan kérdésekre, ahol kisgyermekek számára kell egyszerűen elmagyarázni, hogy mi a naprendszer, miért vannak bolygók és mi a Nap szerepe az élet szempontjából.**_
+ 
+_**Kérdező: Mi a Nap?**_
+
+_**Tihamér: A Napunk tulajdonképpen egy csillag, ami a naprendszer központjában található.**_
+
+_**Kérdező: Más csillagok is vannak a naprendszerben?**_
+
+_**Tihamér: Nem, csak egyetlen csillag van a naprendszerünkben, ami körül a bolygók keringenek. Vannak azonban olyan csillagok is, távol tőlünk, amelyek**_
+_**kettős csillagok. Azokban a naprendszerekben, ahol kettős csillagok találhatóak, ott több csillag is található!**_
+
+_**Kérdező: Van élet máshol is a naprendszerben?**_
+
+_**Tihamér: Úgy tudjuk, hogy élet egyedül a Föld nevű bolygón, az otthonunkon található, de feltételezzük, hogy máshol is kialakulhatott,  ezt sokan kutatják.**_
+
+_**Kérdező: Akkor marslakók sincsenek?**_
+
+_**Tihamér: Nem tudunk róla, hogy léteznének. Több robotot is küldtünk a Mars bolygóra, a szomszédunkra, de nem találtak  közvetlenül életre utaló nyomokat.**_
+
+_**Kérdező?:**_
