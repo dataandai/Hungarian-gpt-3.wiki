@@ -21,3 +21,21 @@ _**A two-column spreadsheet of top science fiction movies and the year of releas
 _**Title|  Year of release**_
 
 
+
+
+## CSS kód generátor, beírod a színt és az azt körülító szöveget és vissazadja a hexát.  A temperature nem 0, hanem nulla közeli kis szám legyen. Pl 0.08
+_**The CSS code for a color like a blue sky at dusk:**_
+
+_**background-color in HEX: #**_
+
+
+_**The CSS code for a color like green forest:**_
+ _**background-color: #**_
+
+
+Itt látszik, hogy a modell tudja a CSS kódokat, de sokat téveszt. 
+
+
+
+
+
