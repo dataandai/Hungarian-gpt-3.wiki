@@ -36,11 +36,13 @@ _**The CSS code for a color like green forest:**_
 Itt látszik, hogy a modell tudja a CSS kódokat, de sokat téveszt. 
 
 
-## Készíts lista promptokat!:  temperature=0.4  0.5 körül
+## Készíts lista promptokat!:  temperature=0.4  0.5 körül, próbálj ki különböző temperature értékeket
 
 _**Sorold fel egy listában a Naprendszer bolygóit: 1.:**_
 
 _**Sorold fel az 5 legnagyobb magyar várost: 1.:**_
+
+_**Sorold fel Európa három legmagasabb hegycsúcsát: 1.:**_
 
 
 
