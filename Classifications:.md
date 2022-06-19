@@ -17,3 +17,14 @@ _**5. Hillary Clinton =  Politicians**_
 _**6. Ronald Reagen =**_
 
 
+
+## Classify companies.   temperature = 0
+
+_**The following is a list of companies and the categories they fall into:**_
+
+_**Apple,**_
+_**Facebook**_
+_**Fedex**_
+
+_**Apple :Category: Technology**_
+_**Facebook:**_
