@@ -46,7 +46,7 @@ _**LONDON:**_
 
 ## Szentiment elemzés a HuLU HuSST https://github.com/nytud/HuSST/   segítségével. temperature = 0.04. Érdemes megnézni, hogy a példák alapján milyen saját példamondatokat generál :) 
 
-{
+
 
         "Sent_id": "dev_12",
 
@@ -54,9 +54,7 @@ _**LONDON:**_
 
         "Label": "negative"
    
- },
-   
- {
+ 
 
         "Sent_id": "dev_13",
 
@@ -64,9 +62,6 @@ _**LONDON:**_
 
         "Label": "negative"
 
-    },
-
-    {
 
         "Sent_id": "dev_14",
 
@@ -74,9 +69,7 @@ _**LONDON:**_
 
         "Label": "neutral"
   
-  },
 
-    {
 
         "Sent_id": "dev_15",
 
@@ -84,18 +77,14 @@ _**LONDON:**_
 
         "Label": "positive"
    
- },
-  
-  {
+
         "Sent_id": "dev_16",
 
         "Sent": "Egy jó szándékú erőfeszítés, amit még mindig túlságosan leterhel a színész szokatlan érzékenysége arra, hogy a legkomolyabb érzelmi lényeget bármilyen szintű hozzáférhetőséggel megjelenítse.",
 
         "Label": "neutral"
 
-    },
 
-    {
 
         "Sent_id": "dev_17",
 
@@ -103,39 +92,29 @@ _**LONDON:**_
 
         "Label": "neutral"
 
-    },
 
-    {
         "Sent_id": "dev_18",
 
         "Sent": "Egy elszánt pillantás a francia forradalomra arisztokraták szemén keresztül.",
 
         "Label": "positive"
 
-    },
 
-    {
-
-        "Sent_id": "dev_19",
+       "Sent_id": "dev_19",
 
         "Sent": "Tom Shadyac egy kicsit többet tanult Adams rendezése óta, de még mindig minden ponton addig időzik, amíg a leglassabb néző is 
-felfogja.",
+        felfogja.",
 
         "Label": "neutral"
 
-    },
-
-    {
 
         "Sent_id": "dev_20",
 
-        "Sent": "Úgy jön le, mint egy kifinomult, visszafogott 102 perces reklámfilm, amely egybe gyúrja a vállalkozói buzgalmat az elégedett ügyfelek beszámolóival.",
+        "Sent": "Úgy jön le, mint egy kifinomult, visszafogott 102 perces reklámfilm, amely egybe gyúrja a vállalkozói buzgalmat az elégedett ügyfelek 
+        beszámolóival.",
 
         "Label": "negative"
 
-    },
-
-    {
 
         "Sent_id": "dev_21",
 
