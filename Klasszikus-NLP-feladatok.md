@@ -43,3 +43,104 @@ _**CRICKET:O -:O ENGLISH:B-MISC COUNTY:I-MISC CHAMPIONSHIP:I-MISC SCORES:O .:O <
 _**LONDON:**_
 
 
+
+## Szentiment elemzés a HuLU HuSST https://github.com/nytud/HuSST/   segítségével. temperature = 0.04. Érdemes megnézni, hogy a példák alapján milyen saját példamondatokat generál :) 
+
+{
+
+        "Sent_id": "dev_12",
+
+        "Sent": "A film olyan, mintha meglévő helyzetekből és más filmek karaktereiből lenne összefűzve.",
+
+        "Label": "negative"
+   
+ },
+   
+ {
+
+        "Sent_id": "dev_13",
+
+        "Sent": "Ha élvezed, hogy megjutalmaz egy forgatókönyv, amely azt feltételezi, hogy nem vagy túl okos, akkor a Vérmunka neked való.",
+
+        "Label": "negative"
+
+    },
+
+    {
+
+        "Sent_id": "dev_14",
+
+        "Sent": "A Minden nap baj bizonyos értelemben siker, de nehéz egy ilyen rideg és halott filmet szeretni.",
+
+        "Label": "neutral"
+  
+  },
+
+    {
+
+        "Sent_id": "dev_15",
+
+        "Sent": "A film bensőséges és ennélfogva merészebb, mint az eredeti elképzelés, amely meghatározza a film produkciós dizájnját.",
+
+        "Label": "positive"
+   
+ },
+  
+  {
+        "Sent_id": "dev_16",
+
+        "Sent": "Egy jó szándékú erőfeszítés, amit még mindig túlságosan leterhel a színész szokatlan érzékenysége arra, hogy a legkomolyabb érzelmi lényeget bármilyen szintű hozzáférhetőséggel megjelenítse.",
+
+        "Label": "neutral"
+
+    },
+
+    {
+
+        "Sent_id": "dev_17",
+
+        "Sent": "Egy családbarát film, amely végül nagyon keveset tesz a fantáziadús alapötletével.",
+
+        "Label": "neutral"
+
+    },
+
+    {
+        "Sent_id": "dev_18",
+
+        "Sent": "Egy elszánt pillantás a francia forradalomra arisztokraták szemén keresztül.",
+
+        "Label": "positive"
+
+    },
+
+    {
+
+        "Sent_id": "dev_19",
+
+        "Sent": "Tom Shadyac egy kicsit többet tanult Adams rendezése óta, de még mindig minden ponton addig időzik, amíg a leglassabb néző is 
+felfogja.",
+
+        "Label": "neutral"
+
+    },
+
+    {
+
+        "Sent_id": "dev_20",
+
+        "Sent": "Úgy jön le, mint egy kifinomult, visszafogott 102 perces reklámfilm, amely egybe gyúrja a vállalkozói buzgalmat az elégedett ügyfelek beszámolóival.",
+
+        "Label": "negative"
+
+    },
+
+    {
+
+        "Sent_id": "dev_21",
+
+        "Sent": "Egy gyors iramú, csillogó, de rendkívül buta darab.",
+
+        "Label": 
+
+
