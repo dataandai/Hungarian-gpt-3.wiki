@@ -1,0 +1,4 @@
+### Itt azok a promptok kapnak helyet, amelyek aktuálisan jelen vannak a szöveges kultúránkban.
+Ilyen például a tiktok videokban gyakran megtalálható POV: azaz, point of view rövidítés és a tl;dr, azaz too long; didn't read
+A _**tl;dr**_ jó lehet egy rövid összefoglaló prompthoz, a _**POV:**_ pedig egy rövid 1-2 mondatos ismertetést ad vissza hosszabb szövegről.
+Ezekhez a promptokhoz álíítsuk alacsonyabbr, 0.1-05 közé a temperature értéket és a max tokenek számát is visszavehetjük arra a válaszhosszra, amit szerenénk kapni. KIpróbáltam még az aka = _**also-known-as**_ és az _**alias**_ promptokat, de nem hozott zero shot sikert, mint a tl;dr, vagy a POV:.
