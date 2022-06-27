@@ -107,8 +107,6 @@ _**A politika olyan, mint az ablakpucolás, a mocsok mindig a másik oldalon van
 
 _**Azt nézem, hogy kegyed tetszik- e már, vagy még kell innom egy-két rumot...**_
 
-_**Nem szabad mondani, hogy cigány. Inkább azt, hogy familiárisan pigmentált.**_
-
 _**A pénznek nincsen szaga, csak annak, akinek nincs pénze.**_
 
 _**Hazudsz, mint az a szúnyog, amelyik azt mondja, hogy holnap vért fog adni.**_
