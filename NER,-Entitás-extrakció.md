@@ -1,51 +1,39 @@
 ## A következő példa promptok különféle entitás kategóriák egyidejű kinyerését teszik lehetővé alacsony (0.1) körüli temperature értéknél. A promt név, szervezet és hely információkat nyer ki néhány bemutatott példa alapján.
 
-_**Nagy Erzsébet nagyon jól érzi magát a Nokiánál, azonban a Németországból érkezett barátjar nehezen boldogul a beilleszkedéssel.**_
+>Nagy Erzsébet nagyon jól érzi magát a Nokiánál, azonban a Németországból érkezett barátjar nehezen boldogul a beilleszkedéssel.
+>>Nagy Erzsébet > Nokia> Németország
 
-_**Nagy >> Erzsébet > Nokia> Németország**_
+>Kiss Júlia az Amazonnál helyezkedett el New Yorkban.
+>>Kiss Júlia > Amazon> New York.
 
-_**Kiss Júlia az Amazonnál helyezkedett el New Yorkban.**_
+>Papp Eszter rendes ember lett amikor Norvégiából hazatért, ahol pincérként dolgozott a Marriott hotelben.
+>>Papp Eszter> Marriott> Norvégia
 
-_**>>Kiss Júlia > Amazon> New York.**_
+>Hegyi Lóránd Magyarországon az Apáczai Általános Iskolában dolgozott.
+>>Hegyi Lóránd> Apáczai Általános Iskola> Magyarország 
 
-_**Papp Eszter rendes ember lett amikor Norvégiából hazatért, ahol pincérként dolgozott a Marriott hotelben.**_
+>Kersztes Barbara a nevem. Lengyelorgyában az M3 cégnek vagyok a jogásza.
+>>Keresztes Barbara>M3>Lengyelország
 
-_**>>Papp Eszter> Marriott> Norvégia**_
+>Tóth András elektronikai termékek gyártása és összeszerelésével foglalkozott a Táhra csapatánál Győrben. 
+>>Tóth András>Táhra>Győr
 
-_**Hegyi Lóránd Magyarországon az Apáczai Általános Iskolában dolgozott.**_
+> Szabó Rudolf HR gyakornok a Somogy megyei Roche-nál
+>>Szabó Rudolf>Roche>>Somogy
 
-_**>>Hegyi Lóránd> Apáczai Általános Iskola> Magyarország**_
+>Illés Magdi takarítónő a Pécsi állatkertben.
+>>Illés Magdi>Pécsi állatkert> Pécs
 
-_**Kersztes Barbara a nevem. Lengyelorgyában az M3 cégnek vagyok a jogásza.**_
+>Ambrus Kamilla pénztáros az Unix Londoni cégében.
+>>Ambrus Kamilla>Unix>London
 
-_**>>Keresztes Barbara>M3>Lengyelország**_
+>Szabó Krisztián Olona cégnek ügyvezetője Californiában.
+>>Szabó Krisztián>Olona >California
 
-_**Tóth András elektronikai termékek gyártása és összeszerelésével foglalkozott a Táhra csapatánál Győrben.**_
+>Sommer Lili iskolánk igazgatója Pozsonyban a Bratislava International School-nál.
+>>Sommer Lili> Bratislava International School> Pozsony
 
-_**>>Tóth András>Táhra>Győr**_
+>Móri Marianna cégtulajdonos a Linux Dubaji ruhagyárnál.
+>>Móri Marianna>Linux>Dubaj
 
-_**Szabó Rudolf HR gyakornok a Somogy megyei Roche-nál**_
-
-_**>>Szabó Rudolf>Roche>>Somogy**_
-
-_**Illés Magdi takarítónő a Pécsi állatkertben.**_
-
-_**>>Illés Magdi>Pécsi állatkert> Pécs**_
-
-_**Ambrus Kamilla pénztáros az Unix Londoni cégében.**_
-
-_**>>Ambrus Kamilla>Unix>London**_
-
-_**Szabó Krisztián Olona cégnek ügyvezetője Californiában.**_
-
-_**>>Szabó Krisztián>Olona >California**_
-
-_**Sommer Lili iskolánk igazgatója Pozsonyban a Bratislava International School-nál.**_
-
-_**>>Sommer Lili> Bratislava International School> Pozsony**_
-
-_**>Móri Marianna cégtulajdonos a Linux Dubaji ruhagyárnál.**_
-
-_**>>Móri Marianna>Linux>Dubaj**_
-
-_**>Németh Norbert a Protask pályázati műhely ügyvezetője Budapesten.**_
+>Németh Norbert a Protask pályázati műhely ügyvezetője Budapesten.
