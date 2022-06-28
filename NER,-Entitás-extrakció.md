@@ -1,4 +1,4 @@
-## A következő példa promptok különféle entitás kategóriák egyidejű kinyerését teszik lehetővé alacsony (0.1 alatti) körüli temperature értéknél. A promt név, szervezet és hely információkat nyer ki néhány bemutatott példa alapján.
+## A következő példa promptok különféle entitás kategóriák egyidejű kinyerését teszik lehetővé alacsony (0.1) körüli temperature értéknél. A promt név, szervezet és hely információkat nyer ki néhány bemutatott példa alapján.
 
 _**Nagy Erzsébet nagyon jól érzi magát a Nokiánál, azonban a Németországból érkezett barátjar nehezen boldogul a beilleszkedéssel.**_
 
